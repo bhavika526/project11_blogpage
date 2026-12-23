@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="BlogSphere is a modern blog website where readers can discover informative and inspiring articles.">
+
+    <title>BlogSphere | Discover Stories</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#" class="logo">
+                Blog<span>Sphere.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#blogs">Explore Blogs</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <a href="#blogs" class="nav-button">Start Reading →</a>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <span class="tag">WELCOME TO BLOGSPHERE</span>
+
+                    <h1>
+                        Stories That
+                        <span>Inspire</span>
+                        Your Everyday Life.
+                    </h1>
+
+                    <p>
+                        Discover interesting articles, explore fresh ideas
+                        and learn something new with every story.
+                    </p>
+
+                    <a href="#blogs" class="primary-btn">
+                        Explore Articles →
+                    </a>
+
+                    <div class="hero-info">
+                        <span>📚 Informative Stories</span>
+                        <span>✨ Fresh Ideas</span>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="hero-image-content">
+                        <span>✍️</span>
+                        <h2>Read. Learn. Grow.</h2>
+                        <p>Every story has something valuable to share.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section class="blog-section" id="blogs">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="tag">OUR BLOG COLLECTION</span>
+                    <h2>Explore Latest Articles</h2>
+                    <p>
+                        Find interesting stories and discover new perspectives.
+                    </p>
+                </div>
+
+                <!-- Search and Filters -->
+                <div class="blog-controls">
+
+                    <div class="search-box">
+                        <span>🔍</span>
+                        <input type="search"
+                            id="searchInput"
+                            placeholder="Search articles..."
+                            aria-label="Search articles">
+                    </div>
+
+                    <div class="result-info">
+                        <span id="resultCount">Loading articles...</span>
+                    </div>
+
+                </div>
+
+                <!-- Loading Message -->
+                <div id="loading" class="message">
+                    <div class="spinner"></div>
+                    <p>Loading amazing articles...</p>
+                </div>
+
+                <!-- Error Message -->
+                <div id="errorMessage" class="message error-message"
+                    hidden>
+                    <h3>Unable to load articles</h3>
+                    <p>Please check your internet connection and try again.</p>
+                    <button id="retryBtn" class="primary-btn">
+                        Try Again
+                    </button>
+                </div>
+
+                <!-- Blog Posts Container -->
+                <div class="blog-grid" id="blogGrid"></div>
+
+                <!-- No Results -->
+                <div id="noResults" class="message" hidden>
+                    <span class="empty-icon">📭</span>
+                    <h3>No articles found</h3>
+                    <p>Try searching with a different keyword.</p>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination-section" id="paginationSection">
+
+                    <button id="prevBtn" class="page-btn">
+                        ← Previous
+                    </button>
+
+                    <div id="pageNumbers" class="page-numbers"></div>
+
+                    <button id="nextBtn" class="page-btn">
+                        Next →
+                    </button>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="container about-content">
+
+                <div>
+                    <span class="tag">ABOUT BLOGSPHERE</span>
+                    <h2>Knowledge Begins With Reading.</h2>
+                </div>
+
+                <p>
+                    BlogSphere is a simple and modern blog front-end
+                    application that fetches article data from a mock API
+                    and displays it dynamically. It makes exploring
+                    different stories simple and enjoyable.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Newsletter Design -->
+        <section class="newsletter">
+            <div class="container newsletter-content">
+                <span>💌</span>
+                <h2>Keep Exploring New Ideas</h2>
+                <p>
+                    Discover interesting articles and make reading
+                    part of your daily journey.
+                </p>
+                <a href="#blogs" class="newsletter-btn">
+                    Read Articles →
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a href="#home" class="logo footer-logo">
+                Blog<span>Sphere.</span>
+            </a>
+
+            <p>
+                Discover stories. Explore ideas. Keep learning.
+            </p>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#blogs">Blogs</a>
+                <a href="#about">About</a>
+            </div>
+
+            <p class="copyright">
+                © <span id="currentYear"></span> BlogSphere.
+                All rights reserved.
+            </p>
+
+        </div>
+    </footer>
+
+</body>
+</html>
